@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Inscrição para o Time de Basquete</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: white;
+      text-align: center;
+    }
+
+    header {
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+
+    header p {
+      max-width: 700px;
+      margin: auto;
+      font-size: 1.2rem;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 15px 35px;
+      background: #22c55e;
+      color: black;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #16a34a;
+      transform: scale(1.05);
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.4);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    iframe {
+      width: 100%;
+      height: 1200px;
+      border: none;
+      border-radius: 15px;
+      margin-top: 30px;
+      background: white;
+    }
+
+    footer {
+      background: #020617;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #cbd5f5;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>🏀 Faça Parte do Nosso Time!</h1>
+  <p>
+    Estamos montando um time incrível e queremos pessoas motivadas, com vontade de aprender,
+    crescer e representar nossa escola com orgulho.
+  </p>
+  <a href="#formulario" class="btn">Quero me inscrever agora</a>
+</header>
+
+<section>
+  <h2>Por que participar?</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>🔥 Evolução pessoal</h3>
+      <p>Você melhora sua disciplina, saúde e autoestima enquanto pratica esporte.</p>
+    </div>
+
+    <div class="card">
+      <h3>🤝 Novas amizades</h3>
+      <p>Faça parte de um grupo unido que se ajuda dentro e fora da quadra.</p>
+    </div>
+
+    <div class="card">
+      <h3>🏆 Competições</h3>
+      <p>Participe de campeonatos e eventos esportivos representando sua escola.</p>
+    </div>
+
+    <div class="card">
+      <h3>💪 Treinos organizados</h3>
+      <p>Treinamentos planejados para todos os níveis: iniciante ao avançado.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Quem pode participar?</h2>
+  <p>
+    Alunos que tenham interesse em aprender, respeitar regras, trabalhar em equipe
+    e se comprometer com os treinos.
+  </p>
+</section>
+
+<section id="formulario">
+  <h2>📝 Inscreva-se agora</h2>
+  <p>Preencha o formulário abaixo para participar do processo de seleção.</p>
+
+  <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSctButaWOV5s7oK9Skjnr0HKDz_pmfbHxZAcSApOQBtYOTFOA/viewform?embedded=true"></iframe>
+</section>
+
+<footer>
+  <p>Projeto Esportivo Escolar • Todos os direitos reservados © 2026</p>
+</footer>
+
+</body>
+</html>
